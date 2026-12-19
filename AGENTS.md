@@ -33,7 +33,7 @@ Alur lengkap (per 2026-09-22, dikonfirmasi mentor Mike): `webinar.html` →
 `webinar-thanks.html` (WA
 grup) *atau* checkout. `dm.html`/`optin.html` → `thanks.html` → CTA balik ke
 `webinar.html`. Detail lengkap ada di vault
-`2 - Projects/Nychothesis/📀 Paradoxical Man.md`.
+`1 - Projects/Nychothesis/📀 Paradoxical Man.md`.
 
 ## Kode voucher
 | Kode | Muncul di | Potongan |
